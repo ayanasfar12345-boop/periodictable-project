@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* 18 Columns for the 18 Groups of the Periodic Table */
+.periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, minmax(60px, 1fr));
+  grid-gap: 6px;
+  max-width: 1200px;
+}
+
+/* Individual Element Box */
+.element {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.element:hover {
+  transform: scale(1.15);
+  z-index: 10;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+.number {
+  font-size: 0.7rem;
+  align-self: flex-start;
+  opacity: 0.8;
+}
+
+.symbol {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 0.6rem;
+  text-align: center;
+  opacity: 0.9;
+}
+
+/* Element Category Colors */
+.nonmetal { background-color: #2d62be; }
+.noble-gas      { background-color: #6a0dad; }
+.alkali-metal   { background-color: #8b3c39; }
+.alkaline-earth { background-color: #f0ad4e; }
+.metalloid      { background-color: #5cb85c; }
+.transition        { background-color: #cc5a6d; }
+.post-transition   { background-color: #0b8d8f;}
+.lanthanide        { background-color: #9e155a; }
+.actinide          { background-color: #bade1e }
+.unknown           { background-color: #e39608; }
